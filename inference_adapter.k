@@ -2,7 +2,7 @@ namespace inference_adapter;
 
 import std;
 import math;
-import .internal.core;
+import .internal.inference_adapter_core;
 
 struct MergedWeights {
     ok:         bool    = false,
@@ -30,7 +30,7 @@ fn load_adapter(base_w: const f64[:], b_mat: const f64[:], a_mat: const f64[:], 
     var d2 = 0.0;
     for i in 0..m {
         for j in 0..n {
-            let delta = sc * core::ba_entry(b_mat, a_mat, i, j, rank, n);
+            let delta = sc * inference_adapter_core::ba_entry(b_mat, a_mat, i, j, rank, n);
             out.w[i * n + j] = base_w[i * n + j] + delta;
             d2 += delta * delta;
         }

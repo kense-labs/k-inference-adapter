@@ -1,4 +1,4 @@
-namespace core;
+namespace inference_adapter_core;
 
 import std;
 import math;
