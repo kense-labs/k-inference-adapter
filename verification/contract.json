@@ -1,0 +1,8 @@
+{
+  "scope": "LoRA 低秩适配器权重合并器 W' = W + (alpha / rank) * B * A，校验秩与矩阵维度并输出增量 Frobenius 范数。",
+  "domain": "秩 r、维度与缩放因子 alpha 组合共 24 组状态，验证 alpha=0 时基座权重保持不变。",
+  "mutant": [
+    "    if m < 1 || n < 1 || rank < 1 || m > 4 || n > 4 || rank > 4 {",
+    "    if m < 1 || n < 1 || rank < 1 || m > 4 || n > 4 || rank >= 4 {"
+  ]
+}
