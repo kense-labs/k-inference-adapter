@@ -1,6 +1,6 @@
 # k-inference-adapter
 
-K1737 · 低秩权重加载 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1737 · 低秩权重加载 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 LoRA 低秩适配器权重合并器 W' = W + (alpha / rank) * B * A，校验秩与矩阵维度并输出增量 Frobenius 范数。
 
@@ -11,7 +11,7 @@ LoRA 低秩适配器权重合并器 W' = W + (alpha / rank) * B * A，校验秩�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import inference_adapter;`：
 
 ```sh
-k add kense-labs/k-inference-adapter --version "^0.1.0"
+k add kense-labs/k-inference-adapter --version "^0.1.1"
 k lock
 k audit
 ```
