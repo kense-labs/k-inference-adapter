@@ -1,6 +1,6 @@
 # 有限域契约验证
 
-- 实现提交 `c0db871be2e573035c559f3e8e0d374b8d30e6d6`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
+- 实现提交 `d1f347a506ffb926c88a5a0ffd22523c386ba245`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
 - [端到端程序](../tests/e2e.k) 通过。验证范围为LoRA 低秩适配器权重合并器 W' = W + (alpha / rank) * B * A，校验秩与矩阵维度并输出增量 Frobenius 范数。
 - [独立判据及枚举](model.k) 生成 10 个观察值，期望为真的有 6 个，为假的有 4 个。
 - 输入边界为秩 r、维度与缩放因子 alpha 组合共 24 组状态，验证 alpha=0 时基座权重保持不变。
